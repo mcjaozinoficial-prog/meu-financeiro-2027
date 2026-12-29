@@ -1,0 +1,20 @@
+MEU FINANCEIRO 2027 — PWA PRONTO PARA PUBLICAÇÃO
+
+Esta pasta contém o aplicativo web e os arquivos necessários para instalá-lo como aplicativo no Android (PWA), com ícone, tela independente e funcionamento offline depois do primeiro acesso.
+
+IMPORTANTE SOBRE O APK:
+Para gerar um APK via PWABuilder/Bubblewrap, o app precisa estar publicado em um endereço HTTPS. Este ambiente não tem Android SDK/Gradle nem acesso a uma hospedagem para publicar o site, então ainda não há um APK compilado neste pacote.
+
+COMO PUBLICAR PELO CELULAR:
+1. Extraia este ZIP para uma pasta chamada financeiro2027.
+2. Abra https://app.netlify.com/drop no Chrome e envie a pasta do site (ou um ZIP contendo os arquivos da pasta na raiz).
+3. Aguarde a publicação e copie o endereço HTTPS gerado.
+4. Abra https://www.pwabuilder.com/ e cole o endereço.
+5. Escolha Package for stores > Android > Generate Package. Para instalar diretamente, escolha a opção Other Android/teste quando disponível e baixe o pacote gerado.
+6. No Android, abra o APK baixado e autorize a instalação desta fonte, se o sistema pedir.
+
+ALTERNATIVA SEM APK:
+Depois de publicar em HTTPS, abra o endereço no Chrome do Android > menu ⋮ > Instalar app ou Adicionar à tela inicial. Isso cria um ícone e abre em tela independente.
+
+DADOS E BACKUP:
+Os lançamentos ficam no armazenamento local do navegador/app. Exporte o backup periodicamente em Metas > Seus dados. Limpar os dados do navegador ou desinstalar pode apagar os dados locais.

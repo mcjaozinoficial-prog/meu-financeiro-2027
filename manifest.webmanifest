@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Meu Financeiro 2027",
+  "short_name": "Financeiro 27",
+  "description": "Controle pessoal de entradas, despesas, contas e metas para 2027.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6f4",
+  "theme_color": "#10251e",
+  "categories": ["finance", "utilities"],
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
